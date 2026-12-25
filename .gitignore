@@ -1,0 +1,23 @@
+# Python virtual environments
+.venv/
+.env/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# MkDocs generated website
+site/
+
+# Environment variables and secrets
+.env.local
+.env.*.local
+
+# IDE files
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db

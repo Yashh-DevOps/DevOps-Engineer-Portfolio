@@ -1,0 +1,94 @@
+site_name: Yash Soni
+site_description: Portfolio of Yash Soni — DevOps Engineer & Cloud Enthusiast specializing in AWS, Docker, Kubernetes, CI/CD, Terraform, and observability.
+site_author: Yash Soni
+# Update this URL with your actual domain or GitHub Pages URL before deploying
+site_url: https://yashsoni.github.io/portfolio/
+
+theme:
+  name: material
+  language: en
+  font:
+    text: Space Grotesk
+    code: JetBrains Mono
+  icon:
+    logo: material/console-network
+    admonition:
+      tip: material/rocket-launch
+      note: material/information-outline
+  palette:
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: cyan
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: cyan
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.top
+    - navigation.instant
+    - navigation.instant.progress
+    - navigation.tracking
+    - content.code.copy
+    - content.tabs.link
+    - search.highlight
+    - toc.follow
+
+nav:
+  - Home: index.md
+  - About Me: about.md
+  - Skills: skills.md
+  - Projects: projects.md
+  - Contact: contact.md
+
+markdown_extensions:
+  - attr_list
+  - md_in_html
+  - tables
+  - admonition
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.inlinehilite
+  - pymdownx.highlight:
+      anchor_linenums: true
+      use_pygments: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+extra_css:
+  - stylesheets/extra.css
+
+extra_javascript:
+  - javascripts/extra.js
+
+extra:
+  generator: false
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/your-username
+      name: GitHub (update link)
+    - icon: fontawesome/brands/linkedin
+      link: https://linkedin.com/in/your-username
+      name: LinkedIn (update link)
+    - icon: fontawesome/solid/envelope
+      link: mailto:your.email@example.com
+      name: Email (update link)
+
+copyright: "&copy; 2026 Yash Soni · Built with MkDocs Material"

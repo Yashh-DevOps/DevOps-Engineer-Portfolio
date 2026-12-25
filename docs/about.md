@@ -21,7 +21,7 @@ hide:
 ## Who Am I?
 
 Welcome to my portfolio! I focus on bridging development and operations through practical automation, reproducible infrastructure, and clear observability. From provisioning cloud environments on AWS with Terraform to containerizing apps with Docker and managing workloads with Kubernetes, I enjoy understanding how every layer of a modern production stack fits together.
-non harmful changes
+
 Alongside core DevOps and Linux system fundamentals, I also have foundational knowledge of **LLMs, RAG (Retrieval-Augmented Generation), AI Agents, Tools, and Agentic AI**, and I'm curious about how AI-assisted workflows can make engineering even smarter.
 
 ## Profile Snapshot

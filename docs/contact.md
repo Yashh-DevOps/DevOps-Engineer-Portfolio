@@ -32,7 +32,7 @@ I'm always open to connecting with recruiters, fellow engineers, and technology 
     </div>
     <h3>LinkedIn</h3>
     <p>Connect with me professionally and follow my journey in cloud infrastructure and DevOps engineering.</p>
-    <a href="https://www.linkedin.com/in/yash-soni-00a00627a/" class="ys-card-link">Visit My LinkedIn Profile &rarr;</a>
+    <a href="https://www.linkedin.com/in/yashh-sonii/" class="ys-card-link">Visit My LinkedIn Profile &rarr;</a>
   </div>
 
   <div class="ys-card">

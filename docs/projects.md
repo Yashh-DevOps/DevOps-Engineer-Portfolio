@@ -35,7 +35,7 @@ A collection of hands-on projects demonstrating my work with cloud infrastructur
       <li>LLM-powered contextual responses</li>
       <li>Docker containerization</li>
     </ul>
-    <a href="https://github.com/Yashh-DevOps/document-rag-assistant" class="ys-card-link">GitHub Repository &rarr;</a>
+    <a href="https://github.com/Yashh-DevOps/Cloud-Native-RAG-Document-Assistant.git" class="ys-card-link">GitHub Repository &rarr;</a>
     <br>
     <a href="https://document-rag-assistant-v1.streamlit.app/" class="ys-card-link">Live Demo &rarr;</a>
   </div>

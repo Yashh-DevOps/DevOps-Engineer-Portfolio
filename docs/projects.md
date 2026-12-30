@@ -17,7 +17,7 @@ A collection of hands-on projects demonstrating my work with cloud infrastructur
       <div class="ys-card-icon">🤖</div>
       <span class="ys-status-badge ys-badge-ai">AI Application</span>
     </div>
-    <h3>Document RAG Assistant</h3>
+    <h3>Cloud Native RAG Document Assistant</h3>
     <p>Built a document-based question-answering application using Retrieval-Augmented Generation (RAG). Users can upload documents and ask questions, with relevant document context retrieved to support AI-generated responses.</p>
     <div class="ys-pill-row" style="margin-bottom: 1rem;">
       <span class="ys-tag">Python</span>
